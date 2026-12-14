@@ -1,0 +1,153 @@
+<html>
+<head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Picker — куда поехать?</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Логотип Travel Picker"></a>
+      <button class="header__burger" id="burger-btn" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="menu">
+        <ul class="menu__list">
+          <li class="menu__item">
+            <a class="menu__link menu__link_active" href="index.html">На главную</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="result.html">Выбранное место</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="days.html">Последний маршрут</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="main">
+    <section class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title">Открой мир с Travel Picker</h1>
+          <p class="hero__text">Подбери идеальное место для отдыха за 3 клика и получи готовый маршрут.</p>
+          <a href="#search" class="button button_primary">Начать поиск</a>
+        </div>
+      </section>
+    <section class="search" id="search">
+      <h2 class="search__title">Куда поехать?</h2>
+      <form class="search__form" action="result.html" method="get">
+        <div class="suitcases">
+          <div class="suitcase">
+            <fieldset class="param">
+              <legend class="param__title">Климат</legend>
+              <input class="param__input" type="radio" id="hot" name="climate" value="hot">
+              <label class="param__label" for="hot">Жара</label>
+              <input class="param__input" type="radio" id="mild" name="climate" value="mild">
+              <label class="param__label" for="mild">Умеренно</label>
+              <input class="param__input" type="radio" id="cold" name="climate" value="cold">
+              <label class="param__label" for="cold">Мороз</label>
+            </fieldset>
+          </div>
+          <div class="suitcase">
+            <fieldset class="param">
+              <legend class="param__title">Местность</legend>
+              <input class="param__input" type="radio" id="sea" name="place" value="sea">
+              <label class="param__label" for="sea">Море</label>
+              <input class="param__input" type="radio" id="city" name="place" value="city">
+              <label class="param__label" for="city">Город</label>
+              <input class="param__input" type="radio" id="nature" name="place" value="nature">
+              <label class="param__label" for="nature">Природа</label>
+            </fieldset>
+          </div>
+          <div class="suitcase">
+            <fieldset class="param">
+              <legend class="param__title">Бюджет</legend>
+              <input class="param__input" type="radio" id="low" name="budget" value="low">
+              <label class="param__label" for="low">Эконом</label>
+              <input class="param__input" type="radio" id="mid" name="budget" value="mid">
+              <label class="param__label" for="mid">Средний</label>
+              <input class="param__input" type="radio" id="high" name="budget" value="high">
+              <label class="param__label" for="high">Люкс</label>
+            </fieldset>
+          </div>
+        </div>
+        <p id="error-message" style="color: #d9534f; font-weight: bold; margin-bottom: 16px; display: none; text-align: center;"></p>
+        <div class="search__row">
+          <div class="search__decor search__decor_flip-flops"></div>
+          <button class="button button_primary" type="submit">Поиск</button>
+          <div class="search__decor search__decor_coconut"></div>
+        </div>
+      </form>
+    </section>
+      <section class="features">
+        <h2 class="features__title">Почему выбирают нас</h2>
+        <div class="features__grid">
+          <article class="features__item">
+            <h3 class="features__name">Быстро</h3>
+            <p class="features__text">Подбор страны занимает меньше минуты.</p>
+          </article>
+          <article class="features__item">
+            <h3 class="features__name">Удобно</h3>
+            <p class="features__text">Все места собраны в одном месте с адресами.</p>
+          </article>
+          <article class="features__item">
+            <h3 class="features__name">Надежно</h3>
+            <p class="features__text">Проверенные локации и рестораны.</p>
+          </article>
+        </div>
+      </section>
+      <section class="contact">
+        <h2 class="contact__title">Остались вопросы?</h2>
+        <form class="contact__form" method="POST" novalidate>
+          <div class="contact__group">
+            <label class="contact__label" for="name">Ваше имя <span class="contact__required">*</span></label>
+            <input class="contact__input" type="text" id="name" name="name" placeholder="Иван">
+          </div>
+          <div class="contact__group">
+            <label class="contact__label" for="email">Email <span class="contact__required">*</span></label>
+            <input class="contact__input" type="email" id="email" name="email" placeholder="ivan@mail.ru">
+          </div>
+          <button class="button button_primary contact__submit" type="submit">Отправить</button>
+        </form>
+      </section>
+  </main>
+    <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <h3 class="footer__title">Travel Picker</h3>
+        <p class="footer__text">Твой личный помощник в путешествиях.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Меню</h3>
+        <ul class="footer__list">
+          <li><a href="index.html" class="footer__link">Главная</a></li>
+          <li><a href="plan.html" class="footer__link">План поездки</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Контакты</h3>
+        <a href="mailto:info@travelpicker.ru" class="footer__link">info@travelpicker.ru</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright">© 2026 Travel Picker. Все права защищены.</p>
+    </div>
+  </footer>
+</div>
+</body>
+<div id="toast" class="toast">Пожалуйста, выберите климат, местность и бюджет</div>
+<div id="toast-contact" class="toast">Пожалуйста, заполните все поля правильно.</div>
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/result.js"></script>
+<script src="js/days.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/burger.js"></script>
+<script src="js/header.js"></script>
+<script src="js/main.js"></script>
+</html>
