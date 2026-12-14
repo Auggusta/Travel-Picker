@@ -1,6 +1,0 @@
-.container {
-  width: 100%;
-  max-width: var(--container-width);
-  margin-inline: auto;
-  padding-inline: max(var(--space-md), calc((100% - var(--container-width)) / 2));
-}
