@@ -1,0 +1,27 @@
+.menu {
+  display: flex;
+  justify-content: center;  
+}
+.menu__list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);       
+  width: 100%;
+  justify-content: center;   
+}
+.menu__link {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: var(--color-text);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.menu__link:hover {
+  text-decoration: none;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.menu__link_active {
+  font-weight: 700;
+}

@@ -1,0 +1,123 @@
+<html>
+<head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Picker — план поездки</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div class="page">
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Логотип Travel Picker"></a>
+      <button class="header__burger" id="burger-btn" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="menu">
+        <ul class="menu__list">
+          <li class="menu__item">
+            <a class="menu__link" href="index.html">На главную</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link menu__link_active" href="result.html">Выбранное место</a>
+          </li>
+          <li class="menu__item">
+            <a class="menu__link" href="days.html">Последний маршрут</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="main">
+    <section class="search">
+      <h1 class="search__title">План поездки</h1>
+      <form class="plan__form" action="days.html" method="get">
+        <input type="hidden" name="city" id="hidden-city">
+        <script>
+          const urlParams = new URLSearchParams(window.location.search);
+          const cityId = urlParams.get('id');
+          if (cityId) {
+            document.getElementById('hidden-city').value = cityId;
+          }
+        </script>
+        <div class="suitcases">
+          <div class="suitcase">
+            <fieldset class="param">
+              <legend class="param__title">Дни</legend>
+              <input class="param__input" type="radio" id="days-7" name="days" value="7">
+              <label class="param__label" for="days-7">7</label>
+              <input class="param__input" type="radio" id="days-14" name="days" value="14">
+              <label class="param__label" for="days-14">14</label>
+              <input class="param__input" type="radio" id="days-21" name="days" value="21">
+              <label class="param__label" for="days-21">21</label>
+            </fieldset>
+          </div>
+          <div class="suitcase">
+            <fieldset class="param">
+              <legend class="param__title">Люди</legend>
+              <input class="param__input" type="radio" id="people-family" name="people" value="family">
+              <label class="param__label" for="people-family">Семья</label>
+              <input class="param__input" type="radio" id="people-friends" name="people" value="friends">
+              <label class="param__label" for="people-friends">Друзья</label>
+              <input class="param__input" type="radio" id="people-solo" name="people" value="solo">
+              <label class="param__label" for="people-solo">Соло</label>
+            </fieldset>
+          </div>
+          <div class="suitcase">
+            <fieldset class="param">
+              <legend class="param__title">Отдых</legend>
+              <input class="param__input" type="radio" id="rest-calm" name="rest" value="calm">
+              <label class="param__label" for="rest-calm">Спокойный</label>
+              <input class="param__input" type="radio" id="rest-active" name="rest" value="active">
+              <label class="param__label" for="rest-active">Активный</label>
+              <input class="param__input" type="radio" id="rest-extreme" name="rest" value="extreme">
+              <label class="param__label" for="rest-extreme">Экстрим</label>
+            </fieldset>
+          </div>
+        </div>
+        <div class="search__row">
+          <div class="search__decor search__decor_flower"></div>
+          <button class="button button_primary" type="submit">Поиск</button>
+          <div class="search__decor search__decor_flower"></div>
+        </div>
+      </form>
+    </section>
+  </main>
+ <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <h3 class="footer__title">Travel Picker</h3>
+        <p class="footer__text">Твой личный помощник в путешествиях.</p>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Меню</h3>
+        <ul class="footer__list">
+          <li><a href="index.html" class="footer__link">Главная</a></li>
+          <li><a href="plan.html" class="footer__link">План поездки</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3 class="footer__title">Контакты</h3>
+        <a href="mailto:info@travelpicker.ru" class="footer__link">info@travelpicker.ru</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright">© 2026 Travel Picker. Все права защищены.</p>
+    </div>
+  </footer>
+</div>
+<div id="toast-plan" class="toast">Пожалуйста, выберите дни, людей и отдых</div>
+<script src="js/data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/result.js"></script>
+<script src="js/days.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/burger.js"></script>
+<script src="js/header.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
+</body>
+</html>
