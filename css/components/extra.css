@@ -23,11 +23,6 @@
 .features__item:hover {
   transform: translateY(-5px);
 }
-.features__item img {
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
-}
 .features__name {
   margin-bottom: 12px;
   color: var(--color-text);
