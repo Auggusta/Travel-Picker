@@ -7,6 +7,7 @@ function getParams() {
     id: url.get("id")
   };
 }
+
 function renderList(items) {
   let html = "";
   for (let i = 0; i < items.length; i++) {
@@ -17,6 +18,7 @@ function renderList(items) {
   }
   return html;
 }
+
 function getIconForText(text) {
   if (!text) return 'day__icon_castle';
   let t = text.toLowerCase();
