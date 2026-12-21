@@ -70,25 +70,8 @@
 .contact__input:invalid:not(:placeholder-shown) {
   border-color: #d9534f; 
 }
-.contact__heading {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 24px;
-}
-.contact__heading img {
-  width: 90px;
-  height: 55px;
-  object-fit: contain;
-  flex-shrink: 0;
-}
 @media (max-width: 768px) {
   .features__grid {
     grid-template-columns: 1fr;
-  }
-  .contact__heading img {
-  width: 55px;
-  height: 40px;
   }
 }
